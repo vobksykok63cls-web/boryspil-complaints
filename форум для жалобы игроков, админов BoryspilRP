@@ -1,0 +1,116 @@
+Добавил выбор, на кого подаётся жалоба, поле с ником игрока или администратора и поле для вашей почты. Заявки будут отправляться на vobksykok63cls@gmail.com; FormSubmit может попросить подтвердить этот адрес при первой отправке.
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Жалоба — Boryspil RP</title>
+  <style>
+    body {
+      max-width: 640px;
+      margin: 40px auto;
+      padding: 0 16px;
+      font-family: Arial, sans-serif;
+      line-height: 1.5;
+    }
+
+    label {
+      display: block;
+      margin: 16px 0 6px;
+    }
+
+    input,
+    select,
+    textarea,
+    button {
+      box-sizing: border-box;
+      width: 100%;
+      padding: 10px;
+      font: inherit;
+    }
+
+    textarea {
+      min-height: 160px;
+      resize: vertical;
+    }
+
+    button {
+      margin-top: 18px;
+      cursor: pointer;
+    }
+
+    .warning {
+      padding: 12px;
+      background: #fff3cd;
+      border: 1px solid #ffe08a;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <p class="warning">
+    Не добавляйте в форму пароли, данные банковских карт или другую конфиденциальную информацию.
+  </p>
+
+  <h1>Жалоба на игрока или администратора Boryspil RP</h1>
+  <p>Заполните форму, чтобы отправить жалобу на рассмотрение.</p>
+
+  <form action="https://formsubmit.co/vobksykok63cls@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="Новая жалоба — Boryspil RP">
+    <input type="hidden" name="_template" value="table">
+
+    <label for="nickname">Ваш игровой ник</label>
+    <input
+      id="nickname"
+      name="Игровой ник заявителя"
+      type="text"
+      required
+      maxlength="100"
+      placeholder="Введите ваш игровой ник"
+    >
+
+    <label for="email">Ваша почта для связи</label>
+    <input
+      id="email"
+      name="_replyto"
+      type="email"
+      required
+      maxlength="254"
+      placeholder="name@example.com"
+    >
+
+    <label for="report-type">На кого подаётся жалоба</label>
+    <select id="report-type" name="Тип жалобы" required>
+      <option value="" disabled selected>Выберите вариант</option>
+      <option value="Игрок">На игрока</option>
+      <option value="Администратор">На администратора</option>
+    </select>
+
+    <label for="reported-player">Ник игрока или администратора</label>
+    <input
+      id="reported-player"
+      name="Ник игрока или администратора"
+      type="text"
+      required
+      maxlength="100"
+      placeholder="Введите ник"
+    >
+
+    <label for="complaint">Описание ситуации</label>
+    <textarea
+      id="complaint"
+      name="Текст жалобы"
+      required
+      maxlength="10000"
+      placeholder="Опишите, что произошло"
+    ></textarea>
+
+    <button type="submit">Отправить жалобу</button>
+  </form>
+
+  <p class="warning">
+    Не добавляйте в форму пароли, данные банковских карт или другую конфиденциальную информацию.
+  </p>
+</body>
+</html>
